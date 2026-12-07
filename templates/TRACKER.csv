@@ -1,0 +1,7 @@
+chapter,shot,time,shot_type,assets,status
+ch00_cold_open,S01,0:00-0:06,A_archive_macro,newspaper_scan.jpg;look_kit.py,todo
+ch00_cold_open,S02,0:06-0:13,E_diorama,library.blend;look_kit.py,todo
+ch00_cold_open,S03,0:13-0:21,D_hero_plinth,hero_object;look_kit.py,todo
+ch00_cold_open,S04,0:21-0:28,B_number_card,title_card,todo
+ch00_cold_open,S05,0:28-0:35,F_cutout_archive,archive_photo.jpg,todo
+ch00_cold_open,S06,0:35-0:42,B_title_card,main_title_3d,todo

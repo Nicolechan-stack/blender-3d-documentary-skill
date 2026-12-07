@@ -1,0 +1,16 @@
+# Secrets & API tokens
+.env
+*.key
+.elevenlabs_key
+*token*
+
+# Media & Blender temp files
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.aiff
+*.blend1
+*.blend2
+__pycache__/
+.DS_Store
