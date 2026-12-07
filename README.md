@@ -60,9 +60,15 @@ curl -sL https://raw.githubusercontent.com/Nicolechan-stack/blender-3d-documenta
 
 ---
 
-## Credits & Inspiration
+## Credits & Acknowledgments / 致谢
 
-Workflow methodology inspired by Kreelux's guide [*How To Make 3D Documentaries with CLAUDE (FREE Workflow)*](https://kreelux.com/resources/claude-3d-documentary-free-workflow).  
+Special thanks to the original creator and workflow guide that inspired this skill:
+
+- **Original X Post & Author:** [@tryahdd](https://x.com/tryahdd) — [Original Thread on X](https://x.com/tryahdd/status/2129344007884980644)
+- **Original Workflow Guide (Kreelux):** [*How To Make 3D Documentaries with CLAUDE (FREE Workflow)*](https://kreelux.com/resources/claude-3d-documentary-free-workflow)
+
+特别感谢原作者 [@tryahdd](https://x.com/tryahdd) 在 [X 原帖](https://x.com/tryahdd/status/2129344007884980644) 与 [Kreelux 完整教程](https://kreelux.com/resources/claude-3d-documentary-free-workflow) 中开源分享的 3D 纪录片制作方法论。
+
 Pilot showcase assets are Public Domain (Wikimedia Commons) and CC0 (Poly Haven: `marble_bust_01`, `fancy_picture_frame_01`, `herringbone_parquet`, `grey_plaster_02`).
 
 ## License
