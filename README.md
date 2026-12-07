@@ -10,6 +10,10 @@
 
 Built end-to-end with this Skill in Blender 4.5 LTS (Apple Silicon Metal GPU) + real Wikimedia Commons Public Domain 1911 archives + Poly Haven CC0 museum scans + ElevenLabs (`Brian`, `/with-timestamps`) + Python/ffmpeg peak-aligned 4-stem mix (`-14.5 LUFS / -1.2 dBTP`):
 
+[![Watch the full 1080p narrated pilot (MP4, 12 MB)](./assets/pilot_preview.gif)](https://github.com/Nicolechan-stack/blender-3d-documentary-skill/releases/download/v1.0.0/the-empty-wall-1911-pilot.mp4)
+
+> **🎬 [Watch / Download Full 1080p Pilot with ElevenLabs Narration & 4-Stem Sound Mix (`v1.0.0` Release, 12 MB)](https://github.com/Nicolechan-stack/blender-3d-documentary-skill/releases/download/v1.0.0/the-empty-wall-1911-pilot.mp4)**
+
 ### 1. Gate 1 Visual Calibration (Before vs. Real Assets + Cinema Post)
 ![Gate 1 Visual Calibration](./assets/gate1_style_frames_r2.png)
 
